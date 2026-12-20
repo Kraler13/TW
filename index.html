@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ulubione filmy</title>
+
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300italic,700,700italic">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/milligram/1.4.1/milligram.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="scripts.js" defer></script>
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <h1>ULUBIONE FILMY</h1>
+        </div>
+    </header>
+
+    <main>
+    <div class="container">
+        <div class="row">
+            <div class="column column-60">
+                <h2>Tytuły</h2>
+
+                <ul id="movieList" style="list-style-type: none;">
+                </ul>
+
+                <button onclick="deliteMovie()">
+                    <i class="fa-solid fa-trash"></i> Usuń
+                </button>
+            </div>
+
+            <div class="column column-40">
+                <h2><i class="fa-solid fa-plus"></i> Dodaj film</h2>
+
+                Tytuł<input type="text" id="movieTitle">
+                Rok<input type="text" id="movieYear">
+                Aktor<input type="text" id="movieActor">
+
+                <button onclick="addMovie()">
+                    <i class="fa-solid fa-film"></i> Dodaj
+                </button>
+            </div>
+        </div>
+    </div>
+</main>
+
+    <footer>
+        <div class="container">
+            <h3>Działa</h3>
+        </div>
+    </footer>
+</body>
+
+</html>
